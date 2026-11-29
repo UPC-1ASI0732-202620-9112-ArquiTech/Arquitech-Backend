@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      BACKEND_HEALTH_URL: ${{ vars.BACKEND_HEALTH_URL || 'https://arquitech-backend-production.up.railway.app/actuator/health' }}
+      BACKEND_HEALTH_URL: ${{ vars.BACKEND_HEALTH_URL || 'https://arquitech-backend-production-295b35f5.up.railway.app/actuator/health' }}
       WEB_URL: ${{ vars.WEB_URL || 'https://arquitech-frontendweb.echacaliazaminaya.workers.dev/' }}
       LANDING_URL: ${{ vars.LANDING_URL || 'https://upc-1asi0732-202620-9112-arquitech.github.io/ArquiTech-LandingPage/' }}
       REQUEST_TIMEOUT_MS: ${{ vars.MONITOR_TIMEOUT_MS || '10000' }}
